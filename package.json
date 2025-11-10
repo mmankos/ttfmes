@@ -1,0 +1,33 @@
+{
+	"name": "@mmankos/ttfmes",
+	"version": "0.1.0",
+	"description": "A tootoot.fm scraper for cities, profiles (establishments, artists), but also individual events.",
+	"keywords": [
+		"tootoot.fm",
+		"scraping",
+		"events",
+		"p-limit",
+		"concurrency",
+		"tickets"
+	],
+	"homepage": "https://github.com/mmankos/ttfmes#readme",
+	"bugs": {
+		"url": "https://github.com/mmankos/ttfmes/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mmankos/ttfmes.git"
+	},
+	"license": "MIT",
+	"author": "Matej Maňkoš",
+	"type": "module",
+	"main": "src/index.mjs",
+	"directories": {
+		"example": "examples"
+	},
+	"dependencies": {
+		"@mmankos/geodistance": "^0.1.0",
+		"axios": "^1.13.2",
+		"p-limit": "^7.2.0"
+	}
+}
